@@ -1,0 +1,20 @@
+cancer_type,ER,HER2_IHC,HER2_ISH,cell_count
+IDC,0,0,Non-Amplified,31612
+ILC,100% 3+,0,Non-Amplified,8609
+IDC,100% 2-3+,3+,Amplified,6178
+IDC,90% 3+,1+,Non-Amplified,5789
+MBC,0,0,Non-Amplified,5619
+IDC,70% 3+,3+,Amplified,5309
+IDC,0,3+,Amplified,4800
+IDC,95% 2+,2+,Non-Amplified,4451
+IDC,95% 2+,1+,Non-Amplified,4409
+ILC,95% 3+,2+,Non-Amplified,3961
+IDC,100% 3+,1+,Non-Amplified,3764
+IDC,30% 1+,0,Non-Amplified,3527
+IDC,0,3+,Amplifie,3024
+IDC,95% 3+,0,Non-Amplified,2531
+IDC,90% 2-3+,0,Non-Amplified,2327
+MBC,0,1+,Non-Amplified,1754
+IDC,100% 2-3+,0,Non-Amplified,1138
+IDC,95% 3+,2+,Non-Amplified,631
+IDC,90% 3+,2+,Non-Amplified,631

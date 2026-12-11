@@ -1,0 +1,50 @@
+celltype_subset,cell_count
+T_cells_c1_CD4+_IL7R,7786
+Cancer LumA SC,7742
+Cancer Cycling,5359
+T_cells_c4_CD8+_ZFP36,5063
+T_cells_c0_CD4+_CCR7,4952
+Endothelial ACKR1,4611
+Cancer Basal SC,4312
+T_cells_c2_CD4+_T-regs_FOXP3,4246
+Cancer Her2 SC,3708
+Plasmablasts,3524
+PVL Differentiated s3,3487
+Cancer LumB SC,3368
+T_cells_c7_CD8+_IFNG,3168
+B cells Memory,2581
+CAFs MSC iCAF-like s1,2309
+CAFs myCAF like s5,2265
+T_cells_c3_CD4+_Tfh_CXCL13,2247
+Myeloid_c10_Macrophage_1_EGR1,2150
+Myeloid_c1_LAM1_FABP5,2122
+Luminal Progenitors,1992
+T_cells_c8_CD8+_LAG3,1955
+T_cells_c9_NK_cells_AREG,1846
+Endothelial CXCL12,1644
+T_cells_c11_MKI67,1528
+Myeloid_c12_Monocyte_1_IL1B,1339
+Mature Luminal,1265
+PVL Immature s1,1169
+Endothelial RGS5,1147
+Myeloid_c2_LAM2_APOE,1126
+T_cells_c10_NKT_cells_FCGR3A,1122
+Myoepithelial,1098
+T_cells_c6_IFIT1,1017
+Myeloid_c8_Monocyte_2_S100A9,935
+CAFs MSC iCAF-like s2,844
+PVL_Immature s2,717
+B cells Naive,625
+CAFs myCAF like s4,602
+CAFs Transitioning s3,553
+Myeloid_c9_Macrophage_2_CXCL10,505
+Cycling_Myeloid,463
+Myeloid_c11_cDC2_CD1C,337
+Myeloid_c4_DCs_pDC_IRF7,331
+T_cells_c5_CD8+_GZMK,284
+Endothelial Lymphatic LYVE1,203
+Myeloid_c3_cDC1_CLEC9A,156
+Myeloid_c0_DC_LAMP3,131
+Myeloid_c7_Monocyte_3_FCGR3A,54
+Cycling PVL,50
+Myeloid_c5_Macrophage_3_SIGLEC1,26
